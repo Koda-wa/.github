@@ -1,12 +1,12 @@
-<a href="https://kodawa.vercel.app">
+<a href="https://kodawa.dev">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/banner-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/banner.svg" width="100%" alt="Kodawa: crafted to the last pixel. Full-stack web studio for websites, web apps and digital products." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/banner-dark.svg" />
+  <img src="https://kodawa.dev/gh/banner.svg" width="100%" alt="Kodawa: crafted to the last pixel. Full-stack web studio for websites, web apps and digital products." />
 </picture>
 </a>
 
 <p align="center">
-  <a href="https://kodawa.vercel.app"><img src="https://img.shields.io/badge/kodawa.vercel.app-0B0B0B?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
+  <a href="https://kodawa.dev"><img src="https://img.shields.io/badge/kodawa.dev-0B0B0B?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
   <a href="https://wa.me/918851740282?text=Hi%20Kodawa!%20I%27d%20like%20to%20talk%20about%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-+91%2088517%2040282-0B0B0B?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <img src="https://img.shields.io/badge/clients-worldwide-0B0B0B?style=flat-square" alt="Clients worldwide" />
   <img src="https://img.shields.io/badge/priced_in-USD-0B0B0B?style=flat-square" alt="Priced in USD" />
@@ -15,32 +15,32 @@
 We design and build websites, web apps and digital products from scratch. No templates, clear prices, and the two people you talk to are the two people who build it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-services-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/h-services.svg" width="100%" alt="01 / Services: What we build" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-services-dark.svg" />
+  <img src="https://kodawa.dev/gh/h-services.svg" width="100%" alt="01 / Services: What we build" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/packages-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/packages.svg" width="100%" alt="Websites from $99: Front Page $99, Landing Page $179, Portfolio $249, Business Website $399, Online Store $699. Web apps: 3D Experience $599, Dashboard $799, MVP Launch $999, SaaS Platform $1,999. Monthly care: Basic $19, Growth $49, Pro $99, or a custom budget." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/packages-dark.svg" />
+  <img src="https://kodawa.dev/gh/packages.svg" width="100%" alt="Websites from $99: Front Page $99, Landing Page $179, Portfolio $249, Business Website $399, Online Store $699. Web apps: 3D Experience $599, Dashboard $799, MVP Launch $999, SaaS Platform $1,999. Monthly care: Basic $19, Growth $49, Pro $99, or a custom budget." />
 </picture>
 
-<sub>Add-ons for anything else: extra pages, a CMS, 3D or motion sections, payments, bookings, SEO, logos and brand kits. 50% upfront, 50% at launch, and you own the code, domain and hosting. See every package and get a live estimate at <a href="https://kodawa.vercel.app/#pricing">kodawa.vercel.app</a>.</sub>
+<sub>Add-ons for anything else: extra pages, a CMS, 3D or motion sections, payments, bookings, SEO, logos and brand kits. 50% upfront, 50% at launch, and you own the code, domain and hosting. See every package and get a live estimate at <a href="https://kodawa.dev/#pricing">kodawa.dev</a>.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-work-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/h-work.svg" width="100%" alt="02 / Work: Selected work" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-work-dark.svg" />
+  <img src="https://kodawa.dev/gh/h-work.svg" width="100%" alt="02 / Work: Selected work" />
 </picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://kodawa.vercel.app/#work"><img src="https://kodawa.vercel.app/work/kit3d-800.webp" width="100%" alt="KitHoarders" /></a>
+<a href="https://kodawa.dev/#work"><img src="https://kodawa.dev/work/kit3d-800.webp" width="100%" alt="KitHoarders" /></a>
 <br /><b>KitHoarders</b><br />
 <sub>A football-jersey store with a 3D kit room: pick a kit off the mannequin, then shop the catalogue.</sub><br />
 <sub><code>React · Three.js · WebGL</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://kodawa.vercel.app/#work"><img src="https://kodawa.vercel.app/work/marketplace-800.webp" width="100%" alt="Digital Marketplace" /></a>
+<a href="https://kodawa.dev/#work"><img src="https://kodawa.dev/work/marketplace-800.webp" width="100%" alt="Digital Marketplace" /></a>
 <br /><b>Digital Marketplace</b><br />
 <sub>A high-contrast marketplace with listings, seller flows and community proof, in a loud neon look.</sub><br />
 <sub><code>React · Three.js</code></sub>
@@ -48,13 +48,13 @@ We design and build websites, web apps and digital products from scratch. No tem
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.excelmasters.in"><img src="https://kodawa.vercel.app/work/excelmasters-800.webp" width="100%" alt="Excel Masters" /></a>
+<a href="https://www.excelmasters.in"><img src="https://kodawa.dev/work/excelmasters-800.webp" width="100%" alt="Excel Masters" /></a>
 <br /><b>Excel Masters</b><br />
 <sub>A gamified Excel learning platform with 579 interactive formula levels, all in the browser.</sub><br />
 <sub><code>React · TypeScript · Vite</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://kodawa.vercel.app/work/chic-800.webp" width="100%" alt="Chic Builder" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://kodawa.dev/work/chic-800.webp" width="100%" alt="Chic Builder" /></a>
 <br /><b>Chic Builder</b><br />
 <sub>An offline-first workout tracker, live on Google Play, with muscle maps and 900+ exercises.</sub><br />
 <sub><code>Next.js · MongoDB · PWA</code></sub>
@@ -62,13 +62,13 @@ We design and build websites, web apps and digital products from scratch. No tem
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kukzze/next-move"><img src="https://kodawa.vercel.app/work/nextmove-800.webp" width="100%" alt="Next Move" /></a>
+<a href="https://github.com/Kukzze/next-move"><img src="https://kodawa.dev/work/nextmove-800.webp" width="100%" alt="Next Move" /></a>
 <br /><b>Next Move</b><br />
 <sub>A free, open-source chess analysis app for Windows, powered by Stockfish 19.</sub><br />
 <sub><code>Rust · Tauri · Three.js</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://oasis-site-seven.vercel.app"><img src="https://kodawa.vercel.app/work/oasis-800.webp" width="100%" alt="Gamer's Oasis SMP" /></a>
+<a href="https://oasis-site-seven.vercel.app"><img src="https://kodawa.dev/work/oasis-800.webp" width="100%" alt="Gamer's Oasis SMP" /></a>
 <br /><b>Gamer's Oasis SMP</b><br />
 <sub>Home of a Minecraft server: live chat, players online, a world map and 750+ custom recipes.</sub><br />
 <sub><code>JavaScript · HTML · CSS</code></sub>
@@ -77,8 +77,8 @@ We design and build websites, web apps and digital products from scratch. No tem
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-stack-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/h-stack.svg" width="100%" alt="03 / Stack: What we build with" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-stack-dark.svg" />
+  <img src="https://kodawa.dev/gh/h-stack.svg" width="100%" alt="03 / Stack: What we build with" />
 </picture>
 
 <p>
@@ -106,8 +106,8 @@ We design and build websites, web apps and digital products from scratch. No tem
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-founders-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/h-founders.svg" width="100%" alt="04 / Founders: Who we are" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-founders-dark.svg" />
+  <img src="https://kodawa.dev/gh/h-founders.svg" width="100%" alt="04 / Founders: Who we are" />
 </picture>
 
 <table>
@@ -115,26 +115,26 @@ We design and build websites, web apps and digital products from scratch. No tem
 <td width="50%" valign="top">
 <b>Daksh</b> · co-founder<br />
 <sub>Builds across the stack, from web apps and 3D to bots and desktop tools.</sub><br /><br />
-<a href="https://kukzze.vercel.app">Portfolio</a> · <a href="https://github.com/Kukzze">GitHub</a> · <a href="https://www.linkedin.com/in/kukzze">LinkedIn</a> · <a href="https://www.instagram.com/kukzze/">Instagram</a>
+<a href="https://kukzze.kodawa.dev">Portfolio</a> · <a href="https://github.com/Kukzze">GitHub</a> · <a href="https://www.linkedin.com/in/kukzze">LinkedIn</a> · <a href="https://www.instagram.com/kukzze/">Instagram</a>
 </td>
 <td width="50%" valign="top">
 <b>Khushi</b> · co-founder<br />
 <sub>Full-stack developer and creator, also known as Tackle Codes.</sub><br /><br />
-<a href="https://khushi-multiverse.vercel.app">Portfolio</a> · <a href="https://www.instagram.com/khushikamal._/">Instagram</a> · <a href="https://www.instagram.com/tacklecodes/">Tackle Codes</a> · <a href="https://www.youtube.com/@tacklecodes">YouTube</a>
+<a href="https://khushi.kodawa.dev">Portfolio</a> · <a href="https://www.instagram.com/khushikamal._/">Instagram</a> · <a href="https://www.instagram.com/tacklecodes/">Tackle Codes</a> · <a href="https://www.youtube.com/@tacklecodes">YouTube</a>
 </td>
 </tr>
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-contact-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/h-contact.svg" width="100%" alt="05 / Contact: Start a project" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-contact-dark.svg" />
+  <img src="https://kodawa.dev/gh/h-contact.svg" width="100%" alt="05 / Contact: Start a project" />
 </picture>
 
 <a href="https://wa.me/918851740282?text=Hi%20Kodawa!%20I%27d%20like%20to%20talk%20about%20a%20project.">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/cta-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/cta.svg" width="100%" alt="Tell us what you're building. WhatsApp +91 88517 40282. Free 15-minute discovery call." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/cta-dark.svg" />
+  <img src="https://kodawa.dev/gh/cta.svg" width="100%" alt="Tell us what you're building. WhatsApp +91 88517 40282. Free 15-minute discovery call." />
 </picture>
 </a>
 
-<p align="center"><sub>Kodawa · full-stack web studio · India · <a href="https://kodawa.vercel.app">kodawa.vercel.app</a></sub></p>
+<p align="center"><sub>Kodawa · full-stack web studio · India · <a href="https://kodawa.dev">kodawa.dev</a></sub></p>
