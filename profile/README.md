@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35735087/README.md)
 <a href="https://kodawa.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/banner-dark.svg" />
@@ -13,7 +12,7 @@
   <img src="https://img.shields.io/badge/priced_in-USD-0B0B0B?style=flat-square" alt="Priced in USD" />
 </p>
 
-We design and engineer websites, web apps and digital products from scratch: fast, scalable and obsessively detailed. You work directly with the two people who build your product, from the first call to launch day.
+We design and build websites, web apps and digital products from scratch. No templates, clear prices, and the two people you talk to are the two people who build it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/h-services-dark.svg" />
@@ -22,7 +21,7 @@ We design and engineer websites, web apps and digital products from scratch: fas
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.vercel.app/gh/packages-dark.svg" />
-  <img src="https://kodawa.vercel.app/gh/packages.svg" width="100%" alt="Websites from $149: Front Page $149, Landing Page $299, Portfolio $449, Business Website $699, Online Store $1,199. Web apps: 3D Experience $999, Dashboard $1,299, MVP Launch $1,499, SaaS Platform $2,999. Monthly care: Basic $29, Growth $79, Pro $149, or a custom budget." />
+  <img src="https://kodawa.vercel.app/gh/packages.svg" width="100%" alt="Websites from $99: Front Page $99, Landing Page $179, Portfolio $249, Business Website $399, Online Store $699. Web apps: 3D Experience $599, Dashboard $799, MVP Launch $999, SaaS Platform $1,999. Monthly care: Basic $19, Growth $49, Pro $99, or a custom budget." />
 </picture>
 
 <sub>Add-ons for anything else: extra pages, a CMS, 3D or motion sections, payments, bookings, SEO, logos and brand kits. 50% upfront, 50% at launch, and you own the code, domain and hosting. See every package and get a live estimate at <a href="https://kodawa.vercel.app/#pricing">kodawa.vercel.app</a>.</sub>
