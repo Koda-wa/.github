@@ -21,7 +21,7 @@ We design and build websites, web apps and digital products from scratch. No tem
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/packages-dark.svg" />
-  <img src="https://kodawa.dev/gh/packages.svg" width="100%" alt="Websites from $99: Front Page $99, Landing Page $179, Portfolio $249, Business Website $399, Online Store $699. Web apps: 3D Experience $599, Dashboard $799, MVP Launch $999, SaaS Platform $1,999. Monthly care: Basic $19, Growth $49, Pro $99, or a custom budget." />
+  <img src="https://kodawa.dev/gh/packages.svg" width="100%" alt="Websites from $99: Front Page $99, Landing Page $199, Portfolio $299, Business Website $499, Online Store $799. Web apps: 3D Experience $899, Dashboard $1,199, MVP Launch $1,499, SaaS Platform $2,999. Monthly care: Basic $19, Growth $49, Pro $99, or a custom budget." />
 </picture>
 
 <sub>Add-ons for anything else: extra pages, a CMS, 3D or motion sections, payments, bookings, SEO, logos and brand kits. 50% upfront, 50% at launch, and you own the code, domain and hosting. See every package and get a live estimate at <a href="https://kodawa.dev/#pricing">kodawa.dev</a>.</sub>
