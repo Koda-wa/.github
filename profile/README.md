@@ -16,6 +16,7 @@
 <p>
 <a href="https://wa.me/918851740282?text=Hi%20Kodawa!%20I%27d%20like%20to%20talk%20about%20a%20project."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/btn-wa-dark.svg" /><img src="https://kodawa.dev/gh/btn-wa.svg" width="273" alt="WhatsApp +91 88517 40282" /></picture></a>
 <a href="https://kodawa.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/btn-site-dark.svg" /><img src="https://kodawa.dev/gh/btn-site.svg" width="147" alt="kodawa.dev" /></picture></a>
+<a href="https://www.linkedin.com/company/kodawa-studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/btn-li-dark.svg" /><img src="https://kodawa.dev/gh/btn-li.svg" width="123" alt="LinkedIn" /></picture></a>
 </p>
 
 <picture>
@@ -165,7 +166,7 @@
 <a href="https://khushi.kodawa.dev"><img src="https://kodawa.dev/work/khushi-800.webp" width="100%" alt="The Khushi Multiverse, Khushi's portfolio" /></a>
 <br /><b>Khushi</b> · co-founder<br />
 <sub>Full-stack developer and creator, also known as Tackle Codes. Her portfolio, The Khushi Multiverse, is a scroll comic with music, mini games and 14 hidden stars.</sub><br /><br />
-<a href="https://khushi.kodawa.dev">Portfolio</a> · <a href="https://www.instagram.com/khushikamal._/">Instagram</a> · <a href="https://www.instagram.com/tacklecodes/">Tackle Codes</a> · <a href="https://www.youtube.com/@tacklecodes">YouTube</a>
+<a href="https://khushi.kodawa.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/khushi-tacklecodes/">LinkedIn</a> · <a href="https://www.instagram.com/khushikamal._/">Instagram</a> · <a href="https://www.instagram.com/tacklecodes/">Tackle Codes</a> · <a href="https://www.youtube.com/@tacklecodes">YouTube</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://kukzze.kodawa.dev"><img src="https://kodawa.dev/work/kukzze-800.webp" width="100%" alt="Daksh's portfolio" /></a>
