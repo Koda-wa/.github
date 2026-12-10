@@ -84,7 +84,7 @@
 <a href="https://kodawa.dev/previews/postmark/" title="Move the cursor and postcards from sixteen places drop along its path, land with a slap and are picked up."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-postmark-dark.svg" /><img src="https://kodawa.dev/gh/pv-postmark.svg" width="25%" alt="Postmark Journeys: Photo trail" /></picture></a><a href="https://kodawa.dev/previews/blackout/" title="Your pointer is a torch on a pitch-black page. Find the chalk code, open the padlock and the lights come on."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-blackout-dark.svg" /><img src="https://kodawa.dev/gh/pv-blackout.svg" width="25%" alt="Blackout Rooms: Flashlight" /></picture></a><a href="https://kodawa.dev/previews/hollis/" title="Scroll and the glass menu bends the team's week under it, then drag a glass handle to move five clocks."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-hollis-dark.svg" /><img src="https://kodawa.dev/gh/pv-hollis.svg" width="25%" alt="Hollis: Liquid glass" /></picture></a><a href="https://kodawa.dev/previews/atelierkei/" title="Type on your own keyboard to press the K75's keys, then scroll to take it apart layer by layer."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-atelierkei-dark.svg" /><img src="https://kodawa.dev/gh/pv-atelierkei.svg" width="25%" alt="Atelier Kei: Exploded view" /></picture></a>
 </p>
 
-<sub>Want one on your site? A signature effect like these is a $149 add-on to any package. Watch all 20 in motion at <a href="https://kodawa.dev/#previews">kodawa.dev</a>.</sub>
+<sub>Want one on your site? A signature effect like these is a $149 add-on to any package. Watch all 20 in motion at <a href="https://kodawa.dev/#previews">kodawa.dev</a>, or open the list of <a href="https://kodawa.dev/previews">20 interactive landing pages</a>.</sub>
 
 <details>
 <summary>All 20 pages as a list</summary>
@@ -124,7 +124,7 @@
   <img src="https://kodawa.dev/gh/packages.svg" width="100%" alt="Websites: Front Page $99, Landing Page $199, Portfolio $299, Business Website $499, Online Store $799. Web apps: 3D Experience $899, Dashboard $1,199, MVP Launch $1,499, SaaS Platform $2,999. Monthly care: Basic Care $19/mo, Growth Care $49/mo, Pro Care $99/mo, Custom budget." />
 </picture>
 
-<sub>Add-ons from $25: extra pages, a CMS, a signature effect, payments, bookings, SEO, extra languages, logos and brand kits. Every build includes 30 days of free fixes after launch, and there are no hidden costs. Pick a package and get a live estimate at <a href="https://kodawa.dev/#pricing">kodawa.dev</a>.</sub>
+<sub>Add-ons from $25: extra pages, a CMS, a signature effect, payments, bookings, SEO, extra languages, logos and brand kits. Every build includes 30 days of free fixes after launch, and there are no hidden costs. Read about our <a href="https://kodawa.dev/services">services</a> or see the full <a href="https://kodawa.dev/pricing">price list</a>. Pick a package and get a live estimate at <a href="https://kodawa.dev/#pricing">kodawa.dev</a>.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-stack-dark.svg" />
