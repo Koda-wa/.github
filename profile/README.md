@@ -69,12 +69,15 @@
 </tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/h-previews-dark.svg" />
-  <img src="https://kodawa.dev/gh/h-previews.svg" width="100%" alt="02 / Previews: 20 pages, one effect each" />
-</picture>
+## 02 / Previews
 
-20 concept landing pages. Each one is built around a single effect, and no two are in the same field. Every tile opens the live page.
+21 concept landing pages. Each one is built around a single effect, and no two are in the same field. Every tile opens the live page.
+
+<p>
+<a href="https://kodawa.dev/previews/saaral/"><img src="https://kodawa.dev/work/pv-saaral-1600.webp" width="100%" alt="Common Ground by Saaral Studio" /></a>
+<br /><b>Common Ground</b> · Saaral Studio<br />
+<sub>Scroll to build two houses, then step inside their shared gym and gaming room.</sub>
+</p>
 
 <p>
 <a href="https://kodawa.dev/previews/halden/" title="Click the watch crystal and the whole hero breaks like glass, revealing the collection behind it."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-halden-dark.svg" /><img src="https://kodawa.dev/gh/pv-halden.svg" width="25%" alt="Halden Watch Co.: Glass shatter" /></picture></a><a href="https://kodawa.dev/previews/vela/" title="Scroll a 3D e-bike through a wind tunnel, open its motor and battery, then book a test ride."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-vela-dark.svg" /><img src="https://kodawa.dev/gh/pv-vela.svg" width="25%" alt="Vela Cycles: Scroll product film" /></picture></a><a href="https://kodawa.dev/previews/nilaya/" title="Push, grab and swing a hanging length of printed silk, then dye it a new colourway from the hem up."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-nilaya-dark.svg" /><img src="https://kodawa.dev/gh/pv-nilaya.svg" width="25%" alt="Nilaya Silks: Silk cloth" /></picture></a><a href="https://kodawa.dev/previews/maree/" title="Five sun care packs lie on rippled sand. Click one and it lifts, turns its label to you and opens its card."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-maree-dark.svg" /><img src="https://kodawa.dev/gh/pv-maree.svg" width="25%" alt="Marée Sun Care: Lineup on sand" /></picture></a>
@@ -84,13 +87,14 @@
 <a href="https://kodawa.dev/previews/postmark/" title="Move the cursor and postcards from sixteen places drop along its path, land with a slap and are picked up."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-postmark-dark.svg" /><img src="https://kodawa.dev/gh/pv-postmark.svg" width="25%" alt="Postmark Journeys: Photo trail" /></picture></a><a href="https://kodawa.dev/previews/blackout/" title="Your pointer is a torch on a pitch-black page. Find the chalk code, open the padlock and the lights come on."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-blackout-dark.svg" /><img src="https://kodawa.dev/gh/pv-blackout.svg" width="25%" alt="Blackout Rooms: Flashlight" /></picture></a><a href="https://kodawa.dev/previews/hollis/" title="Scroll and the glass menu bends the team's week under it, then drag a glass handle to move five clocks."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-hollis-dark.svg" /><img src="https://kodawa.dev/gh/pv-hollis.svg" width="25%" alt="Hollis: Liquid glass" /></picture></a><a href="https://kodawa.dev/previews/atelierkei/" title="Type on your own keyboard to press the K75's keys, then scroll to take it apart layer by layer."><picture><source media="(prefers-color-scheme: dark)" srcset="https://kodawa.dev/gh/pv-atelierkei-dark.svg" /><img src="https://kodawa.dev/gh/pv-atelierkei.svg" width="25%" alt="Atelier Kei: Exploded view" /></picture></a>
 </p>
 
-<sub>Want one on your site? A signature effect like these is a $149 add-on to any package. Watch all 20 in motion at <a href="https://kodawa.dev/#previews">kodawa.dev</a>, or open the list of <a href="https://kodawa.dev/previews">20 interactive landing pages</a>.</sub>
+<sub>Want one on your site? A signature effect like these is a $149 add-on to any package. Watch all 21 in motion at <a href="https://kodawa.dev/#previews">kodawa.dev</a>, or open the list of <a href="https://kodawa.dev/previews">21 interactive landing pages</a>.</sub>
 
 <details>
-<summary>All 20 pages as a list</summary>
+<summary>All 21 pages as a list</summary>
 <br />
 <table>
 <tr><th align="left">Page</th><th align="left">Effect, and what to try</th></tr>
+<tr><td valign="top"><a href="https://kodawa.dev/previews/saaral/">Saaral Studio</a><br /><sub>Architecture studio</sub></td><td valign="top"><b>Scroll-built house</b><br /><sub>Scroll to build two houses, then step inside their shared gym and gaming room.</sub></td></tr>
 <tr><td valign="top"><a href="https://kodawa.dev/previews/halden/">Halden Watch Co.</a><br /><sub>Watchmaker</sub></td><td valign="top"><b>Glass shatter</b><br /><sub>Click the watch crystal and the whole hero breaks like glass, revealing the collection behind it.</sub></td></tr>
 <tr><td valign="top"><a href="https://kodawa.dev/previews/vela/">Vela Cycles</a><br /><sub>E-bike maker</sub></td><td valign="top"><b>Scroll product film</b><br /><sub>Scroll a 3D e-bike through a wind tunnel, open its motor and battery, then book a test ride.</sub></td></tr>
 <tr><td valign="top"><a href="https://kodawa.dev/previews/nilaya/">Nilaya Silks</a><br /><sub>Block-print silk house</sub></td><td valign="top"><b>Silk cloth</b><br /><sub>Push, grab and swing a hanging length of printed silk, then dye it a new colourway from the hem up.</sub></td></tr>
